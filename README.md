@@ -1,3 +1,9 @@
+git init                  # Инициализируем git в папке
+git add .                 # Готовим все файлы к отправке
+git commit -m "Первый коммит" # Фиксируем изменения
+git branch -M main        # Называем главную ветку main
+git remote add origin ВСТАВЬ_СЮДА_ССЫЛКУ_ИЗ_ШАГА_1 # Связываем с GitHub
+git push -u origin main   # Отправляем код на GitHub (нокаут!)
 <!DOCTYPE html>
 <html lang="ru">
 <head>
